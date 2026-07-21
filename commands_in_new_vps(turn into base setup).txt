@@ -1,0 +1,2 @@
+things to add
+ apt install python3.12-venv
